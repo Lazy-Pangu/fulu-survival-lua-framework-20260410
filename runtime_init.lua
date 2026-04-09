@@ -6,6 +6,9 @@ local CONFIG = {
     ENABLE_CONSOLE = false     -- 是否开启控制台窗口    -- 是否允许全局 print 打印日志
 }
 
+_G.RUNTIME_CONFIG = CONFIG
+_G.ENABLE_DEV_TOOLS = CONFIG.ENABLE_CONSOLE
+
 -- 根据配置决定是否开启控制台
 console.enable = CONFIG.ENABLE_CONSOLE
 

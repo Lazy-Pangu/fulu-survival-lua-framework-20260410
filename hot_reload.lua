@@ -185,6 +185,9 @@ function HotReload.Init()
     if reloadTimer then
         return
     end
+    if not _G.ENABLE_DEV_TOOLS then
+        return
+    end
     if get_user_player_count() > 1 then
         print("|cffff8800[HotReload]|r 检测到多人联机，已自动禁用热更新。")
         return
