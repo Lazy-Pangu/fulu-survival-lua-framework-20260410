@@ -1,0 +1,518 @@
+
+effect\A-Bomb.mdx
+effect\ABirth_Portrait.mdx
+effect\ABirth.mdx
+effect\Abstruse.mdx
+effect\AbstruseArrow.mdx
+effect\AbstruseEnergy.mdx
+effect\AbstruseMetathesis.mdx
+effect\AirEssence.mdx
+effect\Airstrike Rocket.mdx
+effect\AncientExplode.mdx
+effect\ApaceGrowth.mdx
+effect\AquaSpike.mdx
+effect\AquaSpikeVersion2.mdx
+effect\Arcane Nova.mdx
+effect\ArcaneAura.mdx
+effect\ArcaneExplosion.mdx
+effect\ArcaneGlaive_2.mdx
+effect\ArmierTrial.mdx
+effect\ArrowTeamcolouredBorder.mdx
+effect\Aura Runica Con Fuego.mdx
+effect\AuraNuke.mdx
+effect\AuraOfDeath.mdx
+effect\Azul Arrow Defrosted.mdx
+effect\Azul Arrow.mdx
+effect\BallOfFlame.mdx
+effect\Banisher_Portrait.mdx
+effect\BasicWaterFlash.mdx
+effect\BeamMissile.mdx
+effect\Black Fang.mdx
+effect\BlackCloudOfFog.mdx
+effect\BlackDragonMissile.mdx
+effect\BlackExplosion.mdx
+effect\BlackHole.mdx
+effect\BlackTide.mdx
+effect\BladeLightBlood.mdx
+effect\BladeLightBlue.mdx
+effect\BladeLightLight.mdx
+effect\BladeLightOrange.mdx
+effect\BladeLightRed.mdx
+effect\BladeLightWhite.mdx
+effect\BladeShockwave.mdx
+effect\Bladestorm_Effect.mdx
+effect\Bladestorm_SwordEffect.mdx
+effect\bladewave.mdx
+effect\BlazingWind.mdx
+effect\BlessingArrowMissile.mdx
+effect\BlizzardEruption.mdx
+effect\BloodBanish.mdx
+effect\BloodBuff.mdx
+effect\BloodElementalMissile.mdx
+effect\BloodSigil.mdx
+effect\Bloodstone Arrow Bloodless.mdx
+effect\Bloodstone Arrow LSD 2.mdx
+effect\Bloodstone Arrow LSD.mdx
+effect\Bloodstone Arrow.mdx
+effect\BlueAftershock.mdx
+effect\BlueAura.mdx
+effect\BlueDragonMissile.mdx
+effect\BlueLaserMissile.mdx
+effect\BlueMissile.mdx
+effect\BlueWave.mdx
+effect\BombBlast.mdx
+effect\BreathOfAcidMissile.mdx
+effect\BrewmasterFireMissile.mdx
+effect\BricksTorch.mdx
+effect\Bubbles.mdx
+effect\Bullerouge.mdx
+effect\Bullet_HMGBurst.mdx
+effect\Bullet_Pistol.mdx
+effect\Bullet_Rifle.mdx
+effect\Bullet_SMGBurst.mdx
+effect\BurningMandala.mdx
+effect\BusterDischarge.mdx
+effect\BusterMissile.mdx
+effect\CallOfAggression.mdx
+effect\CannonadeBomb.mdx
+effect\Cauterize.mdx
+effect\CenarionFury.mdx
+effect\ChanneledLaser.mdx
+effect\ChanneledLaserRed.mdx
+effect\ChaosExplosion.mdx
+effect\ChaosRunicAura.mdx
+effect\ChargingUp.mdx
+effect\ChillingAura.mdx
+effect\ClockRune.mdx
+effect\CloudOfFog.mdx
+effect\ColdBuff.mdx
+effect\ColdSpirit.mdx
+effect\Confirmation_ByEpsilon.mdx
+effect\Confirmation.mdx
+effect\CorpseExplosion.mdx
+effect\CorruptionAura.mdx
+effect\Cosmic Insperation.mdx
+effect\CosmicTouch.mdx
+effect\CrazyWarrior.mdx
+effect\CrimsonWake.mdx
+effect\CrystalMissile.mdx
+effect\CrystalStar.mdx
+effect\CureAura.mdx
+effect\CycloneShield.mdx
+effect\DamageAura.mdx
+effect\DarkAura.mdx
+effect\DarkBreath.mdx
+effect\DarkCurse.mdx
+effect\DarkForceField.mdx
+effect\DarkHands.mdx
+effect\DarkHarvest.mdx
+effect\DarkLightningNova.mdx
+effect\DarknessAura.mdx
+effect\DarknessBomb.mdx
+effect\DarknessMeteor.mdx
+effect\DarkNova.mdx
+effect\DarkShield.mdx
+effect\DarkSoul.mdx
+effect\DarkSwirl.mdx
+effect\DarkVoid.mdx
+effect\DeathandDecayDamage.mdx
+effect\DeathandDecayTarget.mdx
+effect\DeathCoil.mdx
+effect\DeathFumesBreathDamage.mdx
+effect\DeathMissile.mdx
+effect\DecayGreen GroundOnly.mdx
+effect\DefenceMatrix(Fix).mdx
+effect\Defensive Barrier.mdx
+effect\DefensiveBarrierBig.mdx
+effect\desktop.ini
+effect\DetroitSmash_BunosEffect.mdx
+effect\DetroitSmash_Effect_CasterArt.mdx
+effect\DetroitSmash_Effect.mdx
+effect\Devotion_Portrait.mdx
+effect\Devotion.mdx
+effect\Dispersion.mdx
+effect\Divine Storm.mdx
+effect\DivineAegis.mdx
+effect\DivineBarrier.mdx
+effect\DivineRage.mdx
+effect\DivineRing.mdx
+effect\DivineShell.mdx
+effect\DominationAura.mdx
+effect\Dota2.Runes.Bounty.mdx
+effect\Dota2.Runes.DoubleDamage.mdx
+effect\Dota2.Runes.Haste.mdx
+effect\Dota2.Runes.Illusion.mdx
+effect\Dota2.Runes.Invisibility.mdx
+effect\Dota2.Runes.Regeneration.mdx
+effect\DragonRoar.mdx
+effect\DreadAwe.mdx
+effect\Dustshot.mdx
+effect\Dynamit.mdx
+effect\EarthDetonation.mdx
+effect\EarthNova.mdx
+effect\EarthTornado.mdx
+effect\Eclipse.mdx
+effect\EerieFog.mdx
+effect\ElectricBlizzTarget.mdx
+effect\ElectricBlizzTarget2.mdx
+effect\Ember Blue.mdx
+effect\Ember Green.mdx
+effect\Ember Purple.mdx
+effect\Ember Red.mdx
+effect\Ember Teal.mdx
+effect\Ember Yellow.mdx
+effect\Ember.mdx
+effect\EmpathicBond.mdx
+effect\EmpBomb.mdx
+effect\EMPBubble.mdx
+effect\EmpyreanSigil.mdx
+effect\Enchant.mdx
+effect\Enchantment.mdx
+effect\Energy Spark.mdx
+effect\EnergyAura.mdx
+effect\EnergyBlade.mdx
+effect\EnergyBurst_Portrait.mdx
+effect\EnergyBurst.mdx
+effect\EnergyExtractive1.mdx
+effect\EnergyExtractive2.mdx
+effect\EnergyShield_Full.mdx
+effect\EntanglingBonesTarget.mdx
+effect\ExecuteThrust.mdx
+effect\ExplosionBig.mdx
+effect\EyeLazer.mdx
+effect\FaerieFire_Impact.mdx
+effect\FanaticismAura.mdx
+effect\FatalWoundV2.mdx
+effect\FelDragonMissile.mdx
+effect\Fire Crescent Tailed.mdx
+effect\Fire Spear.mdx
+effect\FireArrow.mdx
+effect\FireAura.mdx
+effect\Fireball Major.mdx
+effect\Fireball Medium.mdx
+effect\Fireball Minor.mdx
+effect\Fireball.mdx
+effect\Firebolt Major.mdx
+effect\Firebolt Medium.mdx
+effect\Firebolt Minor.mdx
+effect\Firebolt Rough Major.mdx
+effect\Firebolt Rough Medium.mdx
+effect\Firebolt Rough Minor.mdx
+effect\FireBoltMissile.mdx
+effect\FireLow.mdx
+effect\FireStomp.mdx
+effect\FireStone.mdx
+effect\FireTornado.mdx
+effect\FireWall.mdx
+effect\FireWave.mdx
+effect\FireworksDragonHead.mdx
+effect\FlameBomb.mdx
+effect\ForestBolt.mdx
+effect\FourLeafClover.mdx
+effect\FreezingField.mdx
+effect\FreezingRing.mdx
+effect\freezingsplinter.mdx
+effect\FrostArrowAzul.mdx
+effect\FrostArrowAzulFlakeless.mdx
+effect\FrostArrowAzulRibbonless.mdx
+effect\FrostArrowDefrosted.mdx
+effect\FrostArrowMixed.mdx
+effect\FrostArrowMixedFlakeless.mdx
+effect\FrostArrowMixedRibbonless.mdx
+effect\FrostAura.mdx
+effect\Frostbolt.mdx
+effect\FrostNova.mdx
+effect\FrostRainTarget.mdx
+effect\FrozenOrb.mdx
+effect\GaiaShield.mdx
+effect\GainLife.mdx
+effect\GatherSouls.mdx
+effect\GaussGun.mdx
+effect\Ghost Strike.mdx
+effect\GhostBuff.mdx
+effect\GhostMissile.mdx
+effect\GhostSandFire.mdx
+effect\GJQattack.mdx
+effect\GlaciarAura.mdx
+effect\GlaivesOfWisdomMissile.mdx
+effect\GlowAura.mdx
+effect\GlowingAura.mdx
+effect\Glyphsent.mdx
+effect\GrandNightelfAura.mdx
+effect\GrandOrcAura.mdx
+effect\GrandUndeadAura.mdx
+effect\GreatElderHydraAcidSpewV.148.mdx
+effect\GreatElderHydraLightningOrbV.107.mdx
+effect\GreatLightning.mdx
+effect\GreenRing.mdx
+effect\GreenTorch.mdx
+effect\Grenade.mdx
+effect\HackbuteerAttack.mdx
+effect\HarvestLife.mdx
+effect\HarvestMana.mdx
+effect\HeadHunterWeaponsRight.mdx
+effect\Healing Surge.mdx
+effect\HealingManaWisps.mdx
+effect\HealingSprayMissile.mdx
+effect\Heart_of_the_Storm_Missile5.mdx
+effect\Heart_of_the_Storm16.mdx
+effect\HEG.mdx
+effect\HEY.mdx
+effect\Holy_Fire_Slam.mdx
+effect\HolyAurora.mdx
+effect\HolyAwakening.mdx
+effect\HolyBlessing.mdx
+effect\HolyBomb.mdx
+effect\HolyForce.mdx
+effect\HolyHit.mdx
+effect\HolyRestoration.mdx
+effect\HolySpiral.mdx
+effect\HolyStoneMissile_Portrait.mdx
+effect\HolyStoneMissile.mdx
+effect\HolyStrike.mdx
+effect\Hurricanwave.mdx
+effect\HydraCorrosiveGroundEffectV054.mdx
+effect\HydraLightingOrbGroundEffectV044.mdx
+effect\IceboundSting.mdx
+effect\IceNova.mdx
+effect\IceSlam.mdx
+effect\IceSparks.mdx
+effect\IceStomp.mdx
+effect\IgnisAura.mdx
+effect\IllidanBlueMissile.mdx
+effect\Illuminate.mdx
+effect\Incendiary Bullet Blue.mdx
+effect\Incendiary Bullet Green.mdx
+effect\Incendiary Bullet Orange.mdx
+effect\Incendiary Bullet Purple.mdx
+effect\Incendiary Bullet Red.mdx
+effect\Incendiary Bullet Yellow.mdx
+effect\Innervitality.mdx
+effect\Invisibility_Impact_Chest.mdx
+effect\IonCannon.mdx
+effect\IonCannonBeam.mdx
+effect\Item Ankh.mdx
+effect\Item Bloodfeather Hearth .mdx
+effect\Item Gem True Seeing.mdx
+effect\Item Guldans Skull.mdx
+effect\Item Talisman of the Wild.mdx
+effect\Lascerate.mdx
+effect\LascerateNoSound.mdx
+effect\LascerateOneShotDeath.mdx
+effect\LaserCannon.mdx
+effect\LaserCannonRed.mdx
+effect\LifeAura.mdx
+effect\LifeBreak.mdx
+effect\LifeWave.mdx
+effect\LightFireAura.mdx
+effect\LightningArrow1.mdx
+effect\LightningBallTail.mdx
+effect\LightningBoom.mdx
+effect\LightningNova.mdx
+effect\Lightnings Long.mdx
+effect\LightningSphere_FX.mdx
+effect\LightningWave.mdx
+effect\LightningWrath.mdx
+effect\LightNova.mdx
+effect\LightStrikeArray.mdx
+effect\Magic_Aura_01.mdx
+effect\MagicHammer.mdx
+effect\MagicShield.mdx
+effect\Mana Refresh.mdx
+effect\ManaAura.mdx
+effect\ManaFlareBoltImpact.mdx
+effect\ManatapAura.mdx
+effect\Mass_Dispel.mdx
+effect\MaulCasterBase.mdx
+effect\MeteorStrike_Portrait.mdx
+effect\MeteorStrike.mdx
+effect\MeteorTarget.mdx
+effect\minitype flame.mdx
+effect\MirrorDemon.mdx
+effect\Mjolnir.mdx
+effect\MoltenBoulderV4.MDX
+effect\MoonPunish.mdx
+effect\MoonSight_Buff.mdx
+effect\MysticVeil_Portrait.mdx
+effect\MysticVeil.mdx
+effect\NatureAura.mdx
+effect\NecroticBlast.mdx
+effect\NetherInferno.mdx
+effect\NewGroundEX.mdx
+effect\NewMassiveEX.mdx
+effect\NewSoulArmor.mdx
+effect\NightElfSelectionAura.mdx
+effect\NimbusBlade.mdx
+effect\NSDMSpearMissile.mdx
+effect\Nuke.mdx
+effect\Nuke2.mdx
+effect\OceanWave.mdx
+effect\OrbBlood.mdx
+effect\OrbDragon.mdx
+effect\Orbitalray.mdx
+effect\OrbOfCorruption.mdx
+effect\OrbOfFire.mdx
+effect\OrbOfFrost.mdx
+effect\OrbOfLightning.mdx
+effect\OrbOfSeas.mdx
+effect\OrbOfVenom.mdx
+effect\Orchid.mdx
+effect\OrcRuneAura.mdx
+effect\OutlandStorm.mdx
+effect\Phase Disruptor.mdx
+effect\PhasicShield.mdx
+effect\PhoenixAttack.mdx
+effect\Plasma.mdx
+effect\PlasmaMissile.mdx
+effect\PlasmaTarget.mdx
+effect\PlasmaWave.mdx
+effect\PoisonBreathMissile.mdx
+effect\PoisonHands.mdx
+effect\PoisonSpit.mdx
+effect\PoisonStream.mdx
+effect\Poltergeist.mdx
+effect\PotatoMasher.mdx
+effect\Power_Orb.mdx
+effect\PowerInfusion_Higher.mdx
+effect\PowerInfusion_Lower.mdx
+effect\PrismaticWave.mdx
+effect\Project Ascent Blue.mdx
+effect\Project Ascent Green.mdx
+effect\Project Ascent Orange.mdx
+effect\Project Ascent Purple.mdx
+effect\Project Ascent Red.mdx
+effect\Project Ascent Yellow.mdx
+effect\Providence Aura Blue.mdx
+effect\Providence Aura Green.mdx
+effect\Providence Aura Purple.mdx
+effect\Providence Aura Red.mdx
+effect\Providence Aura Teal.mdx
+effect\Providence Aura.mdx
+effect\PsiWave.mdx
+effect\Punishment_Missle.mdx
+effect\PurgeBuffTarget.mdx
+effect\PurpleAura.mdx
+effect\RadianceHands.mdx
+effect\RadioactiveCloud.mdx
+effect\RageBuff.mdx
+effect\RedAftershock.mdx
+effect\RedBladeShockwave.mdx
+effect\RedBolt.mdx
+effect\RedBomb.mdx
+effect\RedDrum.mdx
+effect\RedHarvest.mdx
+effect\RedHowl.mdx
+effect\RedLaser.mdx
+effect\RedLaserMissile.mdx
+effect\Repair Key.mdx
+effect\Retribution.mdx
+effect\RocketRain.mdx
+effect\RocketRainBirth.mdx
+effect\RocketRainNoFrag.mdx
+effect\RollingKegMissle.mdx
+effect\RuneAura.mdx
+effect\RuneImpale.mdx
+effect\RunicBreath.mdx
+effect\s_EvilWave_Effect.mdx
+effect\s_HolymagicProjectile.mdx
+effect\s_MagicLightning Aura.mdx
+effect\SandAura.MDX
+effect\SandAura2.MDX
+effect\SandTrap.mdx
+effect\SandWaveMissile.mdx
+effect\SapphiricBoost.mdx
+effect\ScannerSweep.mdx
+effect\SeaAura.mdx
+effect\Shadow_Strikes_State_Hand.mdx
+effect\ShadowAssault.mdx
+effect\ShadowBurn.mdx
+effect\ShadowCannon.mdx
+effect\Shining Aura.mdx
+effect\Shiva's Wrath.mdx
+effect\Shiva'sEnchantment.mdx
+effect\Shiva'sOmniscience.mdx
+effect\Shock_Impact_Chest.mdx
+effect\ShootingStar.mdx
+effect\SinisterAura.mdx
+effect\SkullAura.mdx
+effect\SkullBuff.mdx
+effect\SkullMissile.mdx
+effect\SlowTime.mdx
+effect\SmokeColumn.mdx
+effect\SnipeTarget.mdx
+effect\SnowyBlizzardTarget.mdx
+effect\SonicBreathStream.mdx
+effect\SonicWaveMissile.mdx
+effect\SoulArmor.mdx
+effect\SoulMissile.mdx
+effect\SoulRedEmption.mdx
+effect\SpellStop.mdx
+effect\SpiralAura.mdx
+effect\Spirit Orb.mdx
+effect\Star Aura.mdx
+effect\Star of Hope.mdx
+effect\StarAura.mdx
+effect\StarBurst.mdx
+effect\StarburstLessLag.mdx
+effect\Stars_lightning_.MDX
+effect\Static Field.mdx
+effect\StaticRemnant.mdx
+effect\Stomp_Portrait.mdx
+effect\Stomp.mdx
+effect\Stone Shield.mdx
+effect\Stormfall Fel.mdx
+effect\Stormfall Red.mdx
+effect\Stormfall.mdx
+effect\StrangeCloud.mdx
+effect\StrangeLaser.mdx
+effect\SummonedBlades_ByEpsilon.mdx
+effect\SunMoon.mdx
+effect\SunSpear.mdx
+effect\SuperShinythingy.mdx
+effect\SwiftnessAura.mdx
+effect\SwipeCaster.mdx
+effect\TC_EnergyBolt.mdx
+effect\Teleport.mdx
+effect\TheHolyBomb.mdx
+effect\TidalEruption.mdx
+effect\TimeAura.mdx
+effect\ToxicField.mdx
+effect\TwilightSparkle_Portrait.mdx
+effect\TwilightSparkle.mdx
+effect\UndeadAura.mdx
+effect\UnholyStrike.mdx
+effect\Unleash the power.mdx
+effect\VacuumLimit.mdx
+effect\VenomousGaleV2_Portrait.mdx
+effect\VenomousGaleV2.mdx
+effect\VerityView.mdx
+effect\Void Arrow.mdx
+effect\Void Crescent Tailed.mdx
+effect\Void Spear.mdx
+effect\Voidball Major.mdx
+effect\Voidball Medium.mdx
+effect\Voidball Minor.mdx
+effect\Voidbolt Major.mdx
+effect\Voidbolt Medium.mdx
+effect\Voidbolt Minor.mdx
+effect\Voidbolt Rough Major.mdx
+effect\Voidbolt Rough Medium.mdx
+effect\Voidbolt Rough Minor.mdx
+effect\VoidSkullAura.mdx
+effect\Voidwalker_Aura.mdx
+effect\VolcanoShieldTarget.mdx
+effect\Voyager Rocket.mdx
+effect\WarAura.mdx
+effect\WarchiefMissile.mdx
+effect\WaterArmor.mdx
+effect\WaterBlast.mdx
+effect\WaterElemental_Impact_Base.mdx
+effect\WaterEnchant_Portrait.mdx
+effect\WaterEnchant.mdx
+effect\WaterHands.mdx
+effect\WaterOrb.mdx
+effect\WhirlPool.mdx
+effect\White Ring.mdx
+effect\WindMissle.mdx
+effect\WyrmWrath.mdx
+effect\Yellow Circle.mdx

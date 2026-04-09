@@ -1,0 +1,35 @@
+<?local slk = require 'slk' ?>
+
+<?
+-- 近战英雄模板：原始码 Hme1，使用风暴熊猫模型
+local melee = slk.unit.Obla:new 'Hme1' -- 以刀锋大师为模板创建英雄
+melee.Name = "|cffffffff符战士|r" -- 英雄名称（白色）
+melee.propernames = "符战士" -- 英雄称谓（用于顶部显示）
+melee.Primary = "STR" -- 主属性：力量
+melee.file = "Units\\Creeps\\StormPandarenBrewmaster\\StormPandarenBrewmaster.mdl" -- 模型路径（近战）
+melee.modelscale = 1.0 -- 初始模型缩放
+melee.STR = 25 -- 初始力量
+melee.AGI = 20 -- 初始敏捷
+melee.INT = 15 -- 初始智力
+melee.spd = 300 -- 移动速度
+melee.weaptp1 = "normal" -- 攻击类型：近战
+melee.rangeN1 = 100 -- 攻击距离：近战
+melee.Tip = "选择近战英雄" -- 面板提示
+melee.Ubertip = "近战英雄：以力量为主属性，近战输出与承伤更稳。" -- 面板扩展提示
+
+-- 远程英雄模板：原始码 Hra1，使用火焰熊猫模型
+local ranged = slk.unit.Hblm:new 'Hra1' -- 以大法师为模板创建英雄
+ranged.Name = "|cffffffff符道士|r" -- 英雄名称（白色）
+ranged.propernames = "符道士" -- 英雄称谓（顶部显示）
+ranged.Primary = "AGI" -- 主属性：智力
+ranged.file = "Units\\Creeps\\FirePandarenBrewmaster\\FirePandarenBrewmaster.mdl" -- 模型路径（远程）
+ranged.modelscale = 1.0 -- 初始模型缩放
+ranged.STR = 18 -- 初始力量
+ranged.AGI = 26 -- 初始敏捷
+ranged.INT = 20 -- 初始智力
+ranged.spd = 300 -- 移动速度
+ranged.weaptp1 = "mline" -- 攻击类型：远程
+ranged.rangeN1 = 600 -- 攻击距离：远程
+ranged.Tip = "选择远程英雄" -- 面板提示
+ranged.Ubertip = "远程英雄：以敏捷为主属性，安全输出与技能协同更强。" -- 面板扩展提示
+?>

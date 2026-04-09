@@ -1,0 +1,210 @@
+<?local slk = require 'slk'?>
+
+<?
+-- 辅助函数：创建基础物品
+local function create_item(id, base, name, art, desc)
+    local obj = slk.item[base]:new(id)
+    obj.Name = name
+    obj.Tip = name
+    obj.Ubertip = desc
+    obj.Art = art
+    obj.Description = name
+    obj.InterfaceIcon = art
+    obj.abilList = ""
+    return obj
+end
+
+-- 颜色配置
+local COLORS = {
+    [1] = "ffffffff", -- 白
+    [2] = "ff00ff00", -- 绿
+    [3] = "ff00ccff", -- 蓝
+    [4] = "ffa020f0", -- 紫
+    [5] = "ffffa500", -- 橙
+    [6] = "ffff0000", -- 红
+}
+
+-- 掉落模型配置
+local MODELS = {
+    [1] = "Objects\\InventoryItems\\TreasureChest\\treasurechest.mdl",
+    [2] = "baoxiang\\LesserChest_Green.mdx",
+    [3] = "baoxiang\\LesserChest_LightBlue.mdx",
+    [4] = "baoxiang\\LesserChest_Purple.mdx",
+    [5] = "baoxiang\\LesserChest_Orange.mdx",
+    [6] = "baoxiang\\LesserChest_Red.mdx",
+}
+
+local function get_colored_name(name, tier)
+    local color = COLORS[tier] or "ffffffff"
+    return "|c" .. color .. name .. "|r"
+end
+
+-- 通用标签颜色
+local LBL = "|cffffcc00" -- 标签黄
+local VAL = "|cff00ff00" -- 数值绿
+local DESC = "|cffacacac" -- 描述灰
+
+-- ==========================================
+-- 1. 符纸 (1-6阶)
+-- ==========================================
+for i = 1, 6 do
+    local id = 'Ifz' .. i
+    local name = get_colored_name(i .. "阶符纸", i)
+    local mana = 100 + (i-1) * 200
+    local affixes = i
+    
+    local desc = LBL .. "[材料 - 符纸]|r\n" ..
+                 DESC .. "用于绘制" .. i .. "阶符箓的基础载体。|r\n" ..
+                 "\n" ..
+                 LBL .. "灵力上限：|r" .. VAL .. mana .. "|r\n" ..
+                 LBL .. "词条容量：|r" .. VAL .. affixes .. "个|r"
+    
+    -- 图标路径: cailiao\f1.blp ~ f6.blp
+    local art = "cailiao\\f" .. i .. ".blp"
+    
+    local obj = create_item(id, 'rnsp', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.Uses = 1 
+    obj.GoldCost = 100 * i
+    obj.Perishable = 0 
+    obj.class = "Charged" 
+end
+
+-- ==========================================
+-- 2. 朱砂 (1-6阶)
+-- ==========================================
+local BLOOD_NAMES = {
+    "一阶兽血", "二阶灵兽血", "三阶妖血", "四阶大妖精血", "五阶神兽精血", "六阶本命精血"
+}
+
+for i = 1, 6 do
+    local id = 'Izs' .. i
+    local name = get_colored_name(i .. "阶朱砂", i)
+    local mult = 0.5 + (i-1) * 1.2
+    mult = string.format("%.1f", mult)
+    local max_amt = 100 + (i-1) * 200
+    
+    -- 注意：剩余量会由动态脚本替换 "剩余：0g"
+    local desc = LBL .. "[材料 - 朱砂]|r\n" ..
+                 DESC .. "蕴含灵力的特制颜料，决定符箓的威力倍率。|r\n" ..
+                 "\n" ..
+                 LBL .. "剩余：|r" .. VAL .. "0g|r " .. DESC .. "(上限" .. max_amt .. "g)|r\n" ..
+                 LBL .. "威力倍率：|r" .. VAL .. "x" .. mult .. "|r\n" ..
+                 "\n" ..
+                 DESC .. "炼制材料：微量朱砂 + " .. BLOOD_NAMES[i] .. "|r"
+    
+    -- 图标路径: cailiao\s1.blp ~ s6.blp
+    local art = "cailiao\\s" .. i .. ".blp"
+    local obj = create_item(id, 'rnsp', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.class = "Charged"
+    obj.Uses = max_amt
+    obj.GoldCost = 200 * i
+end
+
+-- ==========================================
+-- 3. 朱砂合成材料
+-- ==========================================
+-- 3.1 兽血 (1-6阶)
+for i = 1, 6 do
+    local id = 'Ixe' .. i
+    local name = get_colored_name(BLOOD_NAMES[i], i)
+    local desc = LBL .. "[炼制材料]|r\n" ..
+                 DESC .. "用于炼制" .. i .. "阶朱砂的核心材料。|r"
+                 
+    -- 图标路径: cailiao\xie1.blp ~ xie6.blp
+    local art = "cailiao\\xie" .. i .. ".blp"
+    local obj = create_item(id, 'rnsp', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.class = "Charged"
+end
+
+-- 3.2 朱砂粉
+local zsf_name = "|cffffffff朱砂粉|r"
+local zsf_desc = LBL .. "[基础材料]|r\n" ..
+                 DESC .. "用于炼制朱砂的基础粉末。\n可堆叠，最大999。|r"
+-- 暂时使用通用图标
+local zsf = create_item('Izsf', 'rnsp', zsf_name, "ReplaceableTextures\\CommandButtons\\BTNDust.blp", zsf_desc)
+zsf.file = MODELS[1] -- 默认使用1阶模型
+zsf.class = "Charged"
+zsf.Uses = 1
+
+-- ==========================================
+-- 4. 符笔 (1-6阶)
+-- ==========================================
+for i = 1, 6 do
+    local id = 'Ifb' .. i
+    local name = get_colored_name(i .. "阶符笔", i)
+    local stats = i * 10
+    
+    local erates = {2.0, 5.0, 8.0, 12.0, 18.0, 25.0} -- 定义额外词条概率百分比数组（与brush_data.lua一致：最高阶25%）
+    local prates = {-12.0, -4.0, 1.2, 20.0, 28.0, 36.0} -- 定义完美度加成百分比数组（与brush_data.lua一致：最高阶36%）
+    local extra_pct = erates[i] -- 读取当前阶位的额外词条概率百分比（可能为小数）
+    local perfect_pct = prates[i] -- 读取当前阶位的完美度加成百分比（支持负值与小数）
+    local desc = LBL .. "[装备 - 符笔]|r\n" .. -- 第一行：类别标签
+                 DESC .. "工欲善其事，必先利其器。|r\n" .. -- 第二行：风格化描述
+                 "\n" .. -- 空行分隔
+                 LBL .. "三维加成：|r" .. VAL .. "+" .. stats .. "|r\n" .. -- 第三行：三维加成（整数）
+                 LBL .. "朱砂节约：|r" .. VAL .. "Lv." .. i .. "|r\n" .. -- 第四行：朱砂节约等级（保留等级表示）
+                 LBL .. "额外词条：|r" .. VAL .. string.format("%.1f%%概率", extra_pct) .. "|r\n" .. -- 第五行：额外词条概率（百分比，保留1位小数）
+                 LBL .. "完美加成：|r" .. VAL .. string.format("%+.1f%%", perfect_pct) .. "|r" -- 第六行：完美度加成（百分比，保留1位小数，带正负号）
+                 
+    -- 图标路径: fubi\1.blp ~ 6.blp
+    local art = "fubi\\" .. i .. ".blp"
+    local obj = create_item(id, 'ratc', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.class = "Permanent"
+end
+
+-- ==========================================
+-- 5. 符箓残页 (马甲)
+-- ==========================================
+local page_desc = LBL .. "[特殊物品]|r\n" ..
+                  DESC .. "记载着符箓绘制方法的残页。\n使用后可点亮图鉴。|r"
+local page = create_item('Icy1', 'rnsp', "|cffffcc00符箓残页|r", "ReplaceableTextures\\CommandButtons\\BTNScrollOfHealing.blp", page_desc)
+page.file = MODELS[1] -- 默认使用1阶模型
+page.class = "Campaign"
+page.Usable = 1
+page.Perishable = 1
+
+-- ==========================================
+-- 6. 符箓马甲 (1-6阶)
+-- ==========================================
+-- 这些是动态生成的符箓物品，图标会由脚本动态替换
+for i = 1, 6 do
+    local id = 'Ifm' .. i
+    local name = get_colored_name(i .. "阶符箓", i)
+    
+    local desc = LBL .. "[符箓]|r\n" ..
+                 LBL .. "完美度：|r" .. VAL .. "0%|r\n" ..
+                 LBL .. "剩余灵气：|r" .. VAL .. "0|r\n" ..
+                 "\n" ..
+                 DESC .. "蕴含天地之力的神奇符箓。|r"
+                 
+    -- 默认图标，后续会动态替换为 ziyuan\xxx.blp
+    local art = "ziyuan\\ling.blp" 
+    local obj = create_item(id, 'rnsp', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.class = "Campaign"
+end
+
+-- ==========================================
+-- 7. 符纸制作材料 (1-6阶)
+-- ==========================================
+local PAPER_MAT_NAMES = {
+    "梧桐木", "沉阴木", "雷击木", "养魂木", "建木", "扶桑木"
+}
+
+for i = 1, 6 do
+    local id = 'Ipm' .. i
+    local name = get_colored_name(PAPER_MAT_NAMES[i], i)
+    local desc = LBL .. "[制作材料]|r\n" ..
+                 DESC .. "用于制作" .. i .. "阶符纸的稀有木材。\n可堆叠，最大999。|r"
+                 
+    -- 图标路径: cailiao\mu1.blp ~ mu6.blp
+    local art = "cailiao\\mu" .. i .. ".blp"
+    local obj = create_item(id, 'rnsp', name, art, desc)
+    obj.file = MODELS[i] -- 设置掉落模型
+    obj.class = "Charged"
+end
+?>

@@ -1,0 +1,7 @@
+.trae/
+资源文件/
+*.w3x
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
